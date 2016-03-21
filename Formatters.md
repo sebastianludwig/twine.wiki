@@ -19,7 +19,7 @@ A Twine file consists of multiple _sections_, each _section_ contains _keys_ wit
 
 ![Highlighted Twine file components](https://dl.dropboxusercontent.com/u/4701827/formatter_1.png)
 
-A formatter takes each of these components (and a few more) and formats them, working it's way from the outside inwards. First the method `format_file` is called, that doesn't do much more than calling `format_sections` which in turn calls `format_section` for each section and so on. To get an overview which method calls which, look at the next picture, where each method is represented by a block that is called by it's surrounding block - read it from top to bottom and from the outside in.
+A formatter takes each of these components (and a few more) and formats them, working it's way from the outside inwards. First the method `format_file` is called, which doesn't do much more than calling `format_sections` which in turn calls `format_section` for each section and so on. To get an overview which method calls which, look at the next picture, where each method is represented by a block that is called by it's surrounding block - read it from top to bottom and from the outside in.
 
 ![formatting method calling structure](https://dl.dropboxusercontent.com/u/4701827/formatter_2.png)
 
