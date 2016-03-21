@@ -57,7 +57,7 @@ The process described above is implemented by the structure giving formatter bas
 
 # Write a Formatter
 
-Formatters inherit from [`Abstract`](/mobiata/twine/blob/master/lib/twine/formatters/abstract.rb) and need to specify some basic meta information about the format they are supporting like the format name, the default file name and so on - just take a look at the [class and other formatters](/mobiata/twine/tree/master/lib/twine/formatters) to get an idea.
+Formatters inherit from [`Abstract`](/mobiata/twine/blob/master/lib/twine/formatters/abstract.rb) and need to specify some information about the format they are supporting like the format name, the default file name, if they can handle a directory of localization files and so on - just take a look at the class and the [other formatters](/mobiata/twine/tree/master/lib/twine/formatters) to get an idea.
 
 The `Abstract` formatter also specifies two utility methods to be used when read a localization file, `set_translation_for_key` and `set_comment_for_key`, however the actual parsing is too formatter specific and must be implemented in the `read` method of a formatter.
 
