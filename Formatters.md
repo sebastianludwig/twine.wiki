@@ -80,11 +80,11 @@ Once a formatter has been developed, it can be distributed as a gem and loaded a
 Plugins are specified as values for the `gems` key. The following is an example config:
 
 ```
-gems: appium_twine
+gems: wicked_twine
 ```
 
 Multiple gems can also be specfied in the yaml file.
 
 ```
-gems: [appium_twine, some_other_plugin]
+gems: [wicked_twine, some_other_plugin]
 ```
