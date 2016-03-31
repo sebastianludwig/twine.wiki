@@ -17,7 +17,7 @@ It's a formatters job to transform a Twine file into a localization file of a sp
 
 A Twine file consists of multiple _sections_, each _section_ contains _keys_ with translated _values_, _comments_ and so on. If we highlight the components of the example file, it looks like this:
 
-![Highlighted Twine file components](documentation/formatter_1.md)
+![Highlighted Twine file components](sebastianludwig/twine/documentation/formatter_1.png)
 
 A formatter takes each of these components (and a few more) and formats them, working it's way from the outside inwards. First the method `format_file` is called, which doesn't do much more than calling `format_sections` which in turn calls `format_section` for each section and so on. To get an overview which method calls which, look at the next picture, where each method is represented by a block that is called by its surrounding block - read it from top to bottom and from the outside in.
 
