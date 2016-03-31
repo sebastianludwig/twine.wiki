@@ -17,15 +17,15 @@ It's a formatters job to transform a Twine file into a localization file of a sp
 
 A Twine file consists of multiple _sections_, each _section_ contains _keys_ with translated _values_, _comments_ and so on. If we highlight the components of the example file, it looks like this:
 
-![Highlighted Twine file components](/sebastianludwig/twine/documentation/formatter_1.png)
+![Highlighted Twine file components](/sebastianludwig/twine/tree/master/documentation/formatter_1.png)
 
 A formatter takes each of these components (and a few more) and formats them, working it's way from the outside inwards. First the method `format_file` is called, which doesn't do much more than calling `format_sections` which in turn calls `format_section` for each section and so on. To get an overview which method calls which, look at the next picture, where each method is represented by a block that is called by its surrounding block - read it from top to bottom and from the outside in.
 
-![formatting method calling structure](documentation/formatter_2.png)
+![formatting method calling structure](/mobiata/twine/tree/master/documentation/formatter_2.png)
 
 If we map the _input_ for each method to the example file, it looks like this
 
-![highlighted formatter method input](documentation/formatter_3.png)
+![highlighted formatter method input](/mobiata/twine/tree/master/documentation/formatter_3.png)
 
 As stated at the beginning, the output produced by a formatter depends on the formatter. The output of the Apple formatter would for example be
 
@@ -51,7 +51,7 @@ As stated at the beginning, the output produced by a formatter depends on the fo
 
 Or, highlighted by the method that produces each piece of the output
 
-![highlighted formatter method output](documentation/formatter_4.png)
+![highlighted formatter method output](/mobiata/twine/tree/master/documentation/formatter_4.png)
 
 The process described above is implemented by the structure giving formatter base class [`Abstract`](/mobiata/twine/blob/master/lib/twine/formatters/abstract.rb). To generate a desired output format, a formatter overwrites just enough methods to gain as much control as it needs - it's basically the [Template Method Pattern](https://en.wikipedia.org/wiki/Template_method_pattern) applied again and again.
 
